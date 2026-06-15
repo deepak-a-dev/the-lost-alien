@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">The Lost Alien</string>
+
+    <string name="activity1">Created By : Deepak.A</string>
+    <string name="activity2">Activity 2</string>
+
+    <string name="button">Start</string>
+    <string name="button2">Quit</string>
+
+
+    <string name="the_lost_alien">The Lost Alien</string>
+</resources>
